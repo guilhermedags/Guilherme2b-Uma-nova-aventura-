@@ -1,0 +1,16 @@
+body{
+    background-color:rgb(44, 55, 66);
+    color:black;
+    font-family: "Oswald", sans-serif;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+
+button{
+background-color: rgb(186, 228, 222);
+font-family: "Oswald", sans-serif;
+
+}
